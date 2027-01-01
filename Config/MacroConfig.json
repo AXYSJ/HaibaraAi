@@ -1,10 +1,8 @@
  {
     "urls": 
     [
-         //开头公告类
-        
-        {"name":"⚡┃矜持超级配置┃⚡","url":""}, 
-
+         //开头公告类 
+        {"name":"⚡┃矜持超级配置┃⚡","url":"https://g.blfrp.cn/https://raw.githubusercontent.com/AXYSJ/HaibaraAi/main/Config/MacroConfigTips.json"},
 
 
          //持续维护类
