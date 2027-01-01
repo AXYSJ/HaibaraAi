@@ -1,0 +1,15 @@
+{
+    "spider": "https://g.blfrp.cn/https://raw.githubusercontent.com/AXYSJ/HaibaraAi/refs/heads/main/Core/Jar",
+    "warningText": "⚡欢迎使用矜持超级配置⚡",
+    "sites": [
+        {
+            "key": "Tips",
+            "name": "⚡┃矜持超级配置┃⚡",
+            "type": 3,
+            "api": "csp_XPath",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0
+        }
+    ]
+    }
