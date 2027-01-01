@@ -1,1 +1,32 @@
-1
+ {
+    "urls": 
+    [
+         //开头公告类
+        
+        {"name":"📢:请保持软件为最新版本","url":""}, 
+
+
+
+         //持续维护类
+        {"name":"👑┃饭太硬１号","url":"http://www.饭太硬.cc/tv"},
+        {"name":"👑┃饭太硬２号","url":"http://www.饭太硬.net/tv"},
+        {"name":"👑┃饭太硬３号","url":"http://www.饭太硬.art/tv"},
+        {"name":"👑┃饭太硬４号","url":"http://fty.888484.xyz/tv"},
+        {"name":"👑┃饭太硬５号","url":"https://cdn09022024.gitlink.org.cn/api/v1/repos/xxooo/in/raw/in.bmp"},
+        {"name":"👑┃肥猫１号","url":"http://肥猫.net"},
+        {"name":"👑┃肥猫２号","url":"http://肥猫.net/tv"},
+        {"name":"👑┃肥猫３号","url":"https://w.junce.dpdns.org/fm.gif"},
+        {"name":"👑┃唐三┃王二小１号","url":"https://9280.kstore.vip/newwex.json"},
+        {"name":"👑┃唐三┃王二小２号","url":"https://9280.kstore.space/wex.json"},
+        {"name":"👑┃唐三┃王二小３号","url":"http://tvbox.王二小放牛娃.top"},
+        {"name":"👑┃唐三┃王二小４号","url":"http://tvbox.xn--4kq62z5rby2qupq9ub.top"},
+        {"name":"👑┃唐三┃王二小５号","url":"http://tv.999888987.xyz/"},
+        {"name":"👑┃唐三┃王二小６号","url":"http://tv.999888123.xyz/"},
+        {"name":"👑┃无界Pro版","url":"https://www.xn--rgv465a.top/pro.json"},
+        {"name":"👑┃无界Lite版","url":"https://www.xn--rgv465a.top/lite.json"},
+        {"name":"👑┃无界Kids版","url":"https://www.xn--rgv465a.top/kids.json"},
+        {"name":"👑┃南风","url":"https://g.blfrp.cn/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"}
+
+
+    ]
+}
